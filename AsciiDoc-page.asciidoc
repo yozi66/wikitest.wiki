@@ -2,3 +2,4 @@ This page is created in https://asciidoc.org[AsciiDoc].
 We can mix different markups in the same wiki.
 
 Just another question: How to link wiki pages to each other?
+A link to the home page: link:..[Home]
