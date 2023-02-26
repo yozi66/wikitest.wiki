@@ -4,4 +4,4 @@ We can mix different markups in the same wiki.
 Just another question: How to link wiki pages to each other?
 
 * A link to the main page of the repository: link:..[wikitest]
-* Could not create a relative link to the Home page of the wiki. Maybe this one: link:../wiki[../wiki]? The preview does not work for this link. Maybe after saving?
+* Could not create a relative link to the Home page of the wiki. Maybe this one: link:../wiki[../wiki]? The preview does not work for this link. Maybe after saving? Yes, it works after saving, but not in preview mode.
